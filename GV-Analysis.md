@@ -1,0 +1,1 @@
+GV (Grade-Velocity) Analysis is a technique to analyze mountaineering activities by matching model function to Grade-Velocity curve that represents Horizontal Velocity v.s. Grade (%).
